@@ -1,0 +1,7 @@
+
+A = [1,2,3,4,5,6]
+sqear = [i * 2  for i in A]
+print(sqear)
+
+
+
